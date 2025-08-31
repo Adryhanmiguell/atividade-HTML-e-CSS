@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+}
+
+span {
+  background-color: crimson;
+}
+
+header {
+  background-color: rgb(65, 105, 225);
+  max-width: 70%;
+  width: 51%;
+  padding: 10px;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav {
+  gap: 10px;
+  display: flex;
+}
+
+a {
+  color: rgb(0, 0, 0);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a:hover {
+  color: rgb(255, 255, 255);
+}
+
+.primeira-sessao {
+  border-radius: 1rem;
+  padding: 70px 40px 8px;
+  background-color: rgb(65, 105, 225);
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+  padding: 2rem;
+  margin-top: 20px;
+  height: 100px;
+}
+
+.segunda-sessao {
+  border-radius: 1rem;
+  padding: 70px 40px 8px;
+  background-color: rgb(65, 105, 225);
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+  padding: 2rem;
+  margin-top: 20px;
+  height: 300px;
+}
+
+.terceira-sessao {
+  border-radius: 1rem;
+  padding: 70px 40px 1;
+  background-color: rgb(65, 105, 225);
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+  padding: 1rem;
+  margin-top: 20px;
+  height: 300px;
+  width: 670px;
+}
+
+.terceiro-container {
+  background-color: rgb(47, 0, 85);
+  border-radius: 1rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+  width: 500px;
+  height: 500px;
+}
+
+.hobbieis {
+  background-color: rgb(255, 255, 255);
+  border-radius: 1rem;
+  height: 250px;
+  width: 250px;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.detalhes {
+  background-color: rgb(255, 255, 255);
+  border-radius: 1rem;
+  height: 250px;
+  width: 250px;
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
